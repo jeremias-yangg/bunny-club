@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f6e9f2">
+<title>BUNNY CLUB — NewJeans Fan Page</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap');
+:root{--ink:#17151c;--pink:#f5a6d2;--blue:#a8dafa;--purple:#b8a5ee;--paper:#fffafc;--lime:#d8f06d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+.top{height:9px;background:linear-gradient(90deg,#20b8e7,#8d73df,#ed5db5,#ff8d3d,#f2d83c,#49c77c)}
+header{height:auto;padding:20px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-family:Nunito,sans-serif;font-weight:900;letter-spacing:-1px;font-size:1.35rem}
+.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}
+.brand span{color:#d94eaa}
+nav{display:flex;gap:26px;flex-wrap:wrap}nav a{color:#3d3944;text-decoration:none;font-size:.9rem;font-weight:800}nav a:hover{color:#d94eaa}
+.hero{margin:20px auto 80px;width:88%;max-width:1250px;display:grid;grid-template-columns:.85fr 1.15fr;min-height:490px;border-radius:30px;overflow:hidden;background:#f4e8f2}
+.hero-copy{padding:clamp(32px,6vw,75px);display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 10% 10%,#fff 0 5%,transparent 30%),linear-gradient(145deg,#f8dff0,#dceeff)}
+.kicker{font-size:.75rem;letter-spacing:3px;font-weight:900;color:#8a4c83;text-transform:uppercase}
+h1{font-family:Nunito,sans-serif;font-size:clamp(3.6rem,7vw,6.4rem);line-height:.82;letter-spacing:-5px;margin:20px 0;color:#17151c}
+h1 span{color:#d94eaa}
+.hero-copy p{max-width:410px;line-height:1.7;color:#514b5a}
+.cta{display:inline-block;align-self:flex-start;margin-top:15px;padding:14px 23px;background:#17151c;color:#fff;border-radius:100px;text-decoration:none;font-weight:800;transition:.2s}.cta:hover{background:#d94eaa;transform:translateY(-2px)}
+.hero-photo{position:relative;min-height:380px;background:#17151c}.hero-photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+.photo-tag{position:absolute;bottom:22px;left:22px;background:#fff;padding:11px 16px;border-radius:13px;font-size:.75rem;font-weight:900;letter-spacing:1px;box-shadow:0 6px 25px #0002}
+section{width:86%;max-width:1120px;margin:0 auto 85px}.heading{text-align:center;margin-bottom:30px}.heading small{color:#d94eaa;letter-spacing:3px;text-transform:uppercase;font-weight:900}.heading h2{font-family:Nunito,sans-serif;font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-1.5px;margin:8px 0}.heading p{color:#77717d;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.about-card{border-radius:23px;padding:28px;background:#e6f4fb}.about-card:nth-child(2){background:#fae4f1}.about-card h3{font-family:Nunito,sans-serif;font-size:1.4rem;margin:0 0 8px}.about-card p{color:#5d5864;line-height:1.65;margin:0}.icon{font-size:2rem;margin-bottom:12px}
+.flower-band{border-radius:27px;background:#19171e;color:white;padding:36px 7%;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden}.flower-band h2{font-family:Nunito,sans-serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.05;margin:0}.flower-band p{color:#d8d3dc;line-height:1.6;max-width:520px}.flower-band img{width:130px;height:130px;object-fit:contain;background:white;border-radius:50%;flex:none}
+.gallery{display:grid;grid-template-columns:1.4fr .6fr;gap:16px}.gallery img{width:100%;height:100%;min-height:230px;object-fit:cover;border-radius:23px}.gallery .logo-tile{border-radius:23px;background:linear-gradient(145deg,#f8dff0,#dceeff);display:grid;place-items:center;padding:25px}.gallery .logo-tile img{width:min(100%,210px);height:auto;min-height:0;object-fit:contain}
+footer{text-align:center;padding:30px 15px 42px;color:#77717d;font-size:.82rem}footer b{color:#d94eaa}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;margin-top:8px}.hero-photo{min-height:280px}.hero-copy{padding:38px 8%}.about-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery img{min-height:200px}.gallery .logo-tile{min-height:210px}.flower-band{align-items:flex-start;flex-direction:column}.flower-band img{width:100px;height:100px}section{width:88%}nav{gap:18px}}
+</style>
+</head>
+<body>
+<div class="top"></div>
+<header>
+  <div class="brand"><img src="flower-logo.jpeg" alt="Flor colorida"><div>BUNNY<span> CLUB</span> ♡</div></div>
+  <nav><a href="#about">SOBRE</a><a href="#vibe">A VIBE</a><a href="#gallery">GALERIA</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">unofficial fan page · k-pop</div>
+      <h1>NEW<br><span>JEANS</span><br>♡</h1>
+      <p>Um cantinho de fã inspirado no universo do NewJeans: divertido, espontâneo, colorido e cheio de personalidade. Feito para os Bunnies!</p>
+      <a class="cta" href="#about">ENTRAR NO UNIVERSO ↗</a>
+    </div>
+    <div class="hero-photo">
+      <img src="newjeans-photo.jpeg" alt="Foto enviada pelo usuário do grupo NewJeans">
+      <div class="photo-tag">BUNNIES FOREVER ✦</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="heading"><small>WELCOME, BUNNIES</small><h2>Um espaço para fãs</h2><p>Uma página feita com as imagens que você escolheu.</p></div>
+    <div class="about-grid">
+      <article class="about-card"><div class="icon">🎧</div><h3>Music on repeat</h3><p>Um lugar para celebrar as músicas, os momentos e a energia que fazem a gente amar o grupo.</p></article>
+      <article class="about-card"><div class="icon">🐰</div><h3>Bunny community</h3><p>Um cantinho leve, colorido e cheio de referências visuais para quem faz parte do fandom.</p></article>
+    </div>
+  </section>
+
+  <section id="vibe">
+    <div class="flower-band">
+      <div><h2>COLOR YOUR<br>OWN WORLD ✿</h2><p>Um toque de cor, um pouco de nostalgia e muita personalidade — essa é a vibe do Bunny Club.</p></div>
+      <img src="flower-logo.jpeg" alt="Logo de flor colorida enviada pelo usuário">
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="heading"><small>THE BUNNY MOOD</small><h2>Galeria</h2><p>As imagens que inspiraram este site.</p></div>
+    <div class="gallery">
+      <img src="newjeans-photo.jpeg" alt="Foto do grupo enviada pelo usuário">
+      <div class="logo-tile"><img src="flower-logo.jpeg" alt="Flor colorida enviada pelo usuário"></div>
+    </div>
+  </section>
+</main>
+<footer>Feito com <b>♡</b> para os Bunnies · Fan page não oficial, sem vínculo com o grupo ou sua empresa.</footer>
+</body>
+</html>
